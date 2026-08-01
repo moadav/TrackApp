@@ -3,6 +3,7 @@ import { getTrackDataAsync, selectTracks } from "./trackSlice";
 import { useSelector, useDispatch } from "react-redux";
 import { NavLink } from "react-router-dom";
 import "./track.css"
+import { Helmet } from "react-helmet-async";
 
 export const Track = () => {
   const tracks = useSelector(selectTracks);
@@ -13,6 +14,10 @@ export const Track = () => {
 
   return (
     <>
+      <Helmet>
+        <title>Reports</title>
+        <meta name="description" content="" />
+      </Helmet>
         <h1>Reports</h1>
 
       
